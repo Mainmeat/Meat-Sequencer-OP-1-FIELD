@@ -1,0 +1,63 @@
+{
+  "about": "meat, ported from the original OP-1's meat.opmod: a drum and synth recorder in the unit's sequencer lists. It takes every key, plays the notes itself and records them onto a simple grid, quantised; each part (a drum key, or a note on the synth) then has its own swing, feel, length, pitch or level, drrr (echoes in time), mute and own loop length (polymeter). Its controls are the OG's: rec (a bar's count-in with a click, then recording), play, stop (with shift, clear), and the knobs as before. A click on the master and a gate on the drum (for shortened one-shot hits) are two small sound stages. The take of each instrument is kept in meat.bin, in a folder the computer does not see, three seconds after it last changed.",
+  "name": "meat",
+  "version": 2,
+  "interface": 1,
+  "build": "build_meat",
+  "sources": [
+    "field/meat/meat.cpp",
+    "field/meat/meat_card.s"
+  ],
+  "works_with": [],
+  "serves": [],
+  "exports": [],
+  "pictures": [],
+  "card": {
+    "level": 6,
+    "frame": "meat_frame",
+    "pick": null,
+    "pictures": false,
+    "input": "meat_input",
+    "folders": [
+      {
+        "shown": false
+      }
+    ],
+    "asks": [
+      {
+        "kind": "sequencer",
+        "name": "meat",
+        "synth_only": false,
+        "all_midi": false,
+        "shown": "meat_shown",
+        "tick": "meat_tick",
+        "key": "meat_key",
+        "run": "meat_run",
+        "octave": null,
+        "playing": null
+      },
+      {
+        "kind": "stage",
+        "name": "meatclick",
+        "point": "master_out",
+        "cycles": 8000,
+        "listens": false,
+        "memory": null,
+        "process": "meat_click"
+      },
+      {
+        "kind": "stage",
+        "name": "meatgate",
+        "point": "instrument",
+        "cycles": 14000,
+        "listens": false,
+        "memory": null,
+        "process": "meat_gate"
+      }
+    ]
+  },
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null
+}
