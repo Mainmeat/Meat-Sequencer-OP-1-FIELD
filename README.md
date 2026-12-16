@@ -10,9 +10,17 @@ It is an open-field pack for OP-1 Field firmware 1.7.3.
 
 ## Install
 
-Copy `meat.pack` onto your OP-1 Field like a sample (open-field picks it up). Then pick
-**meat** in the drum's or the synth's sequencer list. Each instrument keeps its own takes, and they are saved on the
-unit, so they come back after a restart.
+You need an OP-1 Field on OS 1.7.3 with open-field installed.
+
+1. Switch the OP-1 Field on as normal and plug it into your computer with a USB-C cable that carries data.
+2. In Chrome, open the open-field install page (https://lap0573.github.io/open-field/) and press **connect**.
+3. In the packs section, find **meat** and add it, or press **+** and pick `meat.pack` from this repository.
+4. Press **send to your OP-1**, then **T1** on the OP-1 Field to confirm. It restarts by itself.
+5. Pick **meat** in the drum's or the synth's sequencer list.
+
+On Windows or Linux you can also copy `meat.pack` into the `packs` folder in disk mode and restart.
+
+Each instrument keeps its own takes, and they are saved on the unit, so they come back after a restart.
 
 ## Controls (on Meat's sequencer screen)
 
